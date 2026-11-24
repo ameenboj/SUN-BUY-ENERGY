@@ -1,0 +1,41 @@
+/* Transparent SUN BUY Energy vector logo. */
+.handoff-page .site-header > .brand {
+  flex: 0 0 auto;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  animation: brand-logo-arrive .9s .1s cubic-bezier(.2, .75, .25, 1) both;
+}
+.handoff-page .site-header > .brand .brand-logo {
+  display: block;
+  width: 104px;
+  height: 70px;
+  object-fit: contain;
+}
+.handoff-page .site-header.is-scrolled > .brand .brand-logo { width: 88px; height: 60px; }
+.handoff-page .cinematic-footer .brand-footer {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.handoff-page .cinematic-footer .brand-footer .brand-logo {
+  width: 112px;
+  height: 76px;
+  object-fit: contain;
+}
+@keyframes brand-logo-arrive {
+  from { opacity: 0; transform: translateY(8px) scale(.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@media (max-width: 720px) {
+  .handoff-page .site-header > .brand .brand-logo { width: 84px; height: 56px; }
+  .handoff-page .site-header.is-scrolled > .brand .brand-logo { width: 76px; height: 52px; }
+  .handoff-page .cinematic-footer .brand-footer .brand-logo { width: 88px; height: 60px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .handoff-page .site-header > .brand { animation: none; }
+}

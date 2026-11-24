@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+  <title id="title">SUN BUY Energy</title>
+  <rect width="96" height="96" rx="23" fill="#10243A"/>
+  <g aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M48 12v8M36 13l3 7M60 13l-3 7M25 20l5 7M71 20l-5 7M17 37l8 2M79 37l-8 2" fill="none" stroke="#E0B65E" stroke-width="3.5"/>
+    <circle cx="48" cy="46" r="24" fill="#D6A74F"/>
+    <path d="M12 53h72L77 84H19z" fill="#F2EBDD" stroke="#D6A74F" stroke-width="2"/>
+    <path d="M16 69h64M31 56l-4 24m21-25v27m17-26 4 24" fill="none" stroke="#10243A" stroke-opacity=".72" stroke-width="1.4"/>
+  </g>
+</svg>

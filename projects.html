@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#100d0a" />
+    <meta name="description" content="Photos de projets solaires SUN BUY Energy : installations sur toiture et structures inclin&eacute;es." />
+    <title>Nos projets solaires — SUN BUY Energy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700;800&family=Noto+Naskh+Arabic:wght@400;500;600;700" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="cinematic.css" />
+    <link rel="stylesheet" href="pages.css" />
+    <link rel="stylesheet" href="projects.css" />
+    <link rel="stylesheet" href="brand-identity.css" />
+    <link rel="stylesheet" href="assistant.css" />
+    <link rel="icon" href="assets/sun-buy-icon.ico" sizes="16x16 32x32 48x48 64x64" type="image/x-icon" />
+    <link rel="icon" href="assets/sun-buy-icon.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" sizes="180x180" />
+    <script src="projects-translations-ar.js" defer></script>
+    <script src="language.js" defer></script>
+    <script src="script.js" defer></script>
+    <script src="projects-gallery.js" defer></script>
+  </head>
+  <body class="handoff-page projects-page">
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+    <header class="site-header" id="top">
+      <a class="brand" href="index.html#top" aria-label="SUN BUY Energy, accueil">
+        <img class="brand-logo" src="assets/sun-buy-logo.svg" alt="SUN BUY Energy" width="768" height="520" />
+      </a>
+      <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span></button>
+      <nav class="main-nav" id="primary-navigation" aria-label="Navigation principale">
+        <a href="index.html#top">Accueil</a>
+        <a href="about.html">L’entreprise</a>
+        <a href="services.html">Solutions</a>
+        <a href="products.html">Équipements</a>
+        <a href="projects.html" aria-current="page">Projets</a>
+        <a href="advice.html">Conseils</a>
+        <a class="mobile-nav-cta" href="contact.html#quote-form">Parler de mon projet <span aria-hidden="true">↗</span></a>
+      </nav>
+      <a class="button button-dark header-cta" href="contact.html#quote-form">Parler de mon projet <span aria-hidden="true">↗</span></a>
+      <button class="language-toggle" type="button" data-language-toggle data-i18n-skip aria-label="Afficher le site en arabe"><span data-language-label>العربية</span></button>
+    </header>
+
+    <main>
+      <section class="projects-hero" aria-labelledby="projects-title">
+        <div class="projects-hero-reel" data-project-hero-reel aria-label="Photos des installations SUN BUY Energy">
+          <img class="projects-hero-slide is-active" src="assets/projects/rooftop-peimar-19-04kwc.jpg" alt="Champ de panneaux PEIMAR install&eacute; sur une grande toiture." fetchpriority="high" data-hero-slide="0" />
+          <img class="projects-hero-slide" src="assets/projects/rooftop-peimar-5kw.jpg" alt="Panneaux solaires PEIMAR sur toiture, photo annot&eacute;e avec un onduleur de 5 kW." loading="eager" data-hero-slide="1" />
+          <img class="projects-hero-slide" src="assets/projects/raised-array-structure.jpg" alt="Structure sur&eacute;lev&eacute;e et vue sous les panneaux solaires." loading="eager" data-hero-slide="2" />
+          <img class="projects-hero-slide" src="assets/projects/rooftop-trina-3kw.jpg" alt="Installation solaire Trina sur toiture, photo annot&eacute;e avec un onduleur de 3 kW." loading="eager" data-hero-slide="3" />
+        </div>
+        <div class="projects-hero-shade" aria-hidden="true"></div>
+        <div class="projects-hero-content">
+          <p class="projects-kicker"><span aria-hidden="true"></span> Portfolio solaire SUN BUY Energy</p>
+          <h1 id="projects-title">Nos projets solaires.<br /><em>En photos, sur le terrain.</em></h1>
+          <p class="projects-hero-lead">Parcourez sept installations r&eacute;elles : des panneaux sur toiture, des structures inclin&eacute;es et les puissances visibles sur les photos.</p>
+          <div class="projects-hero-actions">
+            <a class="button button-lime" href="#photos">Voir les photos <span aria-hidden="true">&#8595;</span></a>
+            <a class="hero-secondary" href="contact.html#quote-form">Parler de mon projet <span aria-hidden="true">&#8599;</span></a>
+          </div>
+          <div class="projects-hero-stats" aria-label="Aper&ccedil;u du portfolio">
+            <div><strong>07</strong><span>photos de projets</span></div>
+            <div><strong>03</strong><span>albums &agrave; parcourir</span></div>
+            <div><strong>05</strong><span>photos avec donn&eacute;es visibles</span></div>
+          </div>
+        </div>
+        <div class="projects-hero-controls" role="group" aria-label="Choisir une photo de couverture">
+          <span>Portfolio &middot; SUN BUY Energy</span>
+          <div>
+            <button class="is-active" type="button" data-hero-control="0" aria-label="Photo de couverture 1" aria-pressed="true">01</button>
+            <button type="button" data-hero-control="1" aria-label="Photo de couverture 2" aria-pressed="false">02</button>
+            <button type="button" data-hero-control="2" aria-label="Photo de couverture 3" aria-pressed="false">03</button>
+            <button type="button" data-hero-control="3" aria-label="Photo de couverture 4" aria-pressed="false">04</button>
+          </div>
+        </div>
+        <a class="projects-hero-scroll" href="#photos"><span>D&eacute;filer pour d&eacute;couvrir</span><i aria-hidden="true"></i></a>
+      </section>
+
+      <section class="projects-overview" aria-labelledby="projects-overview-title">
+        <div class="projects-overview-copy">
+          <p class="projects-eyebrow">SUN BUY ENERGY &middot; R&Eacute;ALISATIONS</p>
+          <h2 id="projects-overview-title">Du concret,<br /><em>sur chaque toit.</em></h2>
+        </div>
+        <div class="projects-overview-note">
+          <p>Des vues de chantier pour d&eacute;couvrir le rendu des panneaux et des structures, avec les d&eacute;tails qui apparaissent sur les photos d&rsquo;origine.</p>
+          <p class="projects-source-note">Les valeurs sont retranscrites telles qu&rsquo;elles figurent sur les visuels. Une mention &laquo; onduleur &raquo; indique la puissance de l&rsquo;onduleur ; 19,04 kWc est la seule puissance de champ explicitement affich&eacute;e.</p>
+        </div>
+      </section>
+
+      <div class="projects-marquee" aria-hidden="true"><div class="projects-marquee-track"><span>INSTALLATIONS R&Eacute;ELLES</span><i>&#10037;</i><span>TOITURES &amp; STRUCTURES</span><i>&#10037;</i><span>PHOTOS DE CHANTIER</span><i>&#10037;</i><span>DONN&Eacute;ES LUES SUR LES VISUELS</span><i>&#10037;</i><span>INSTALLATIONS R&Eacute;ELLES</span><i>&#10037;</i><span>TOITURES &amp; STRUCTURES</span><i>&#10037;</i><span>PHOTOS DE CHANTIER</span><i>&#10037;</i><span>DONN&Eacute;ES LUES SUR LES VISUELS</span><i>&#10037;</i></div></div>
+
+      <section class="projects-gallery-section" id="photos" aria-labelledby="projects-gallery-title">
+        <div class="projects-gallery-heading">
+          <div><p class="projects-eyebrow">PHOTOS &middot; ALBUMS</p><h2 id="projects-gallery-title">Les installations<br /><em>en images.</em></h2></div>
+          <p class="projects-gallery-intro">Choisissez un album, ouvrez une photo, puis faites d&eacute;filer les autres vues de l&rsquo;album.</p>
+        </div>
+        <div class="project-album-tabs" role="tablist" aria-label="Albums photos">
+          <button class="project-album-tab is-active" id="album-tab-all" type="button" role="tab" aria-selected="true" aria-controls="project-photo-panel" tabindex="0" data-album-tab="all">Toutes les photos <span>07</span></button>
+          <button class="project-album-tab" id="album-tab-roof" type="button" role="tab" aria-selected="false" aria-controls="project-photo-panel" tabindex="-1" data-album-tab="roof">Toitures <span>03</span></button>
+          <button class="project-album-tab" id="album-tab-raised" type="button" role="tab" aria-selected="false" aria-controls="project-photo-panel" tabindex="-1" data-album-tab="raised">Structures inclin&eacute;es <span>04</span></button>
+          <button class="project-album-tab" id="album-tab-specs" type="button" role="tab" aria-selected="false" aria-controls="project-photo-panel" tabindex="-1" data-album-tab="specs">Puissance indiqu&eacute;e <span>05</span></button>
+        </div>
+        <div class="projects-album-caption" aria-live="polite"><span class="projects-album-caption-mark" aria-hidden="true">&#10037;</span><p id="project-album-description">Sept photos de projets : choisissez une cat&eacute;gorie ou parcourez la galerie compl&egrave;te.</p><span class="projects-album-count" id="project-album-count">07 photos</span></div>
+
+        <div class="project-photo-grid" id="project-photo-panel" role="tabpanel" aria-labelledby="album-tab-all" tabindex="0">
+          <article class="project-photo-card" data-project-card data-albums="raised" data-title="Structure sur&eacute;lev&eacute;e" data-capacity="Puissance non indiqu&eacute;e" data-description="Vue sous les panneaux et sur leur structure porteuse. Aucune puissance n&rsquo;est lisible sur cette photo." data-main="assets/projects/raised-array-structure.jpg" data-main-alt="Vue sous un grand champ de panneaux photovolta&iuml;ques sur structure m&eacute;tallique sur&eacute;lev&eacute;e.">
+            <div class="project-card-visual"><button class="project-photo-open" type="button" data-project-open aria-label="Agrandir la photo 1, structure sur&eacute;lev&eacute;e"><img class="project-card-main-image" src="assets/projects/raised-array-structure.jpg" alt="Vue sous un grand champ de panneaux photovolta&iuml;ques sur structure m&eacute;tallique sur&eacute;lev&eacute;e." loading="lazy" decoding="async" /><span class="project-photo-expand" aria-hidden="true">&#8599;</span></button><span class="project-card-number">01 <i>/ 07</i></span></div>
+            <div class="project-photo-card-copy"><div class="project-photo-card-top"><small>STRUCTURE SUR&Eacute;LEV&Eacute;E</small><strong>Donn&eacute;e non indiqu&eacute;e</strong></div><h3>Structure photovolta&iuml;que</h3><p>Vue technique du support m&eacute;tallique et de la face arri&egrave;re des modules.</p></div>
+          </article>
+          <article class="project-photo-card" data-project-card data-albums="roof" data-title="Installation en toiture" data-capacity="Puissance non indiqu&eacute;e" data-description="Panneaux photovolta&iuml;ques inclin&eacute;s sur une toiture. Aucune puissance n&rsquo;est lisible sur cette photo." data-main="assets/projects/rooftop-tilted-array.jpg" data-main-alt="Rang&eacute;es de panneaux photovolta&iuml;ques inclin&eacute;s sur une toiture plate, sous un ciel clair.">
+            <div class="project-card-visual"><button class="project-photo-open" type="button" data-project-open aria-label="Agrandir la photo 2, installation en toiture"><img class="project-card-main-image" src="assets/projects/rooftop-tilted-array.jpg" alt="Rang&eacute;es de panneaux photovolta&iuml;ques inclin&eacute;s sur une toiture plate, sous un ciel clair." loading="lazy" decoding="async" /><span class="project-photo-expand" aria-hidden="true">&#8599;</span></button><span class="project-card-number">02 <i>/ 07</i></span></div>
+            <div class="project-photo-card-copy"><div class="project-photo-card-top"><small>TOITURE</small><strong>Donn&eacute;e non indiqu&eacute;e</strong></div><h3>Champ solaire sur toiture</h3><p>Vue d&rsquo;ensemble des panneaux et de leur inclinaison sur le toit.</p></div>
+          </article>
+          <article class="project-photo-card" data-project-card data-albums="roof specs" data-title="Installation Trina Solar" data-capacity="Onduleur 3 kW" data-description="La photo d&rsquo;origine indique un onduleur de 3 kW et une garantie de 30 ans." data-main="assets/projects/rooftop-trina-3kw.jpg" data-main-alt="Installation photovolta&iuml;que Trina Solar sur toiture, photo annot&eacute;e avec un onduleur de 3 kW et une garantie de 30 ans.">
+            <div class="project-card-visual"><button class="project-photo-open" type="button" data-project-open aria-label="Agrandir la photo 3, installation Trina Solar avec onduleur 3 kW"><img class="project-card-main-image" src="assets/projects/rooftop-trina-3kw.jpg" alt="Installation photovolta&iuml;que Trina Solar sur toiture, photo annot&eacute;e avec un onduleur de 3 kW et une garantie de 30 ans." loading="lazy" decoding="async" /><span class="project-photo-expand" aria-hidden="true">&#8599;</span></button><span class="project-card-number">03 <i>/ 07</i></span></div>
+            <div class="project-photo-card-copy"><div class="project-photo-card-top"><small>TRINA SOLAR &middot; TOITURE</small><strong>Onduleur 3 kW</strong></div><h3>Installation Trina Solar</h3><p>La l&eacute;gende de la photo indique un onduleur de 3 kW et une garantie de 30 ans.</p></div>
+          </article>
+          <article class="project-photo-card" data-project-card data-albums="raised specs" data-title="Structure Trina Solar" data-capacity="Onduleur 2 kW" data-description="La photo d&rsquo;origine indique un onduleur de 2 kW et une garantie de 30 ans." data-main="assets/projects/raised-trina-2kw.jpg" data-main-alt="Vue sous une installation Trina Solar sur&eacute;lev&eacute;e, photo annot&eacute;e avec un onduleur de 2 kW et une garantie de 30 ans.">
+            <div class="project-card-visual"><button class="project-photo-open" type="button" data-project-open aria-label="Agrandir la photo 4, structure Trina Solar avec onduleur 2 kW"><img class="project-card-main-image" src="assets/projects/raised-trina-2kw.jpg" alt="Vue sous une installation Trina Solar sur&eacute;lev&eacute;e, photo annot&eacute;e avec un onduleur de 2 kW et une garantie de 30 ans." loading="lazy" decoding="async" /><span class="project-photo-expand" aria-hidden="true">&#8599;</span></button><span class="project-card-number">04 <i>/ 07</i></span></div>
+            <div class="project-photo-card-copy"><div class="project-photo-card-top"><small>TRINA SOLAR &middot; STRUCTURE</small><strong>Onduleur 2 kW</strong></div><h3>Structure inclin&eacute;e Trina</h3><p>Vue de la structure et de la face arri&egrave;re des panneaux ; onduleur 2 kW indiqu&eacute; sur l&rsquo;image.</p></div>
+          </article>
+          <article class="project-photo-card" data-project-card data-albums="roof specs" data-title="Installation PEIMAR" data-capacity="Onduleur 5 kW" data-description="La photo d&rsquo;origine indique un onduleur de 5 kW et une garantie de 30 ans." data-main="assets/projects/rooftop-peimar-5kw.jpg" data-main-alt="Panneaux photovolta&iuml;ques PEIMAR sur toit plat, photo annot&eacute;e avec un onduleur de 5 kW et une garantie de 30 ans.">
+            <div class="project-card-visual"><button class="project-photo-open" type="button" data-project-open aria-label="Agrandir la photo 5, installation PEIMAR avec onduleur 5 kW"><img class="project-card-main-image" src="assets/projects/rooftop-peimar-5kw.jpg" alt="Panneaux photovolta&iuml;ques PEIMAR sur toit plat, photo annot&eacute;e avec un onduleur de 5 kW et une garantie de 30 ans." loading="lazy" decoding="async" /><span class="project-photo-expand" aria-hidden="true">&#8599;</span></button><span class="project-card-number">05 <i>/ 07</i></span></div>
+            <div class="project-photo-card-copy"><div class="project-photo-card-top"><small>PEIMAR &middot; TOITURE</small><strong>Onduleur 5 kW</strong></div><h3>Panneaux PEIMAR sur toiture</h3><p>La l&eacute;gende de la photo indique un onduleur de 5 kW et une garantie de 30 ans.</p></div>
+          </article>
+          <article class="project-photo-card" data-project-card data-albums="roof specs" data-title="Champ photovolta&iuml;que PEIMAR" data-capacity="Puissance 19,04 kWc" data-description="La photo d&rsquo;origine indique une puissance de 19,04 kWc et une garantie de 30 ans." data-main="assets/projects/rooftop-peimar-19-04kwc.jpg" data-main-alt="Grande installation photovolta&iuml;que PEIMAR sur toiture, photo annot&eacute;e avec une puissance de 19,04 kWc et une garantie de 30 ans.">
+            <div class="project-card-visual"><button class="project-photo-open" type="button" data-project-open aria-label="Agrandir la photo 6, champ PEIMAR de 19,04 kWc"><img class="project-card-main-image" src="assets/projects/rooftop-peimar-19-04kwc.jpg" alt="Grande installation photovolta&iuml;que PEIMAR sur toiture, photo annot&eacute;e avec une puissance de 19,04 kWc et une garantie de 30 ans." loading="lazy" decoding="async" /><span class="project-photo-expand" aria-hidden="true">&#8599;</span></button><span class="project-card-number">06 <i>/ 07</i></span></div>
+            <div class="project-photo-card-copy"><div class="project-photo-card-top"><small>PEIMAR &middot; TOITURE</small><strong>19,04 kWc</strong></div><h3>Un champ solaire de grande surface</h3><p>La l&eacute;gende de la photo indique 19,04 kWc pour le champ photovolta&iuml;que.</p></div>
+          </article>
+          <article class="project-photo-card" data-project-card data-albums="raised specs" data-title="Structure Trina Solar" data-capacity="Onduleur 3 kW" data-description="La photo d&rsquo;origine indique un onduleur de 3 kW et une garantie de 30 ans." data-main="assets/projects/raised-trina-3kw.jpg" data-main-alt="Installation photovolta&iuml;que Trina Solar sur structure inclin&eacute;e, photo annot&eacute;e avec un onduleur de 3 kW et une garantie de 30 ans.">
+            <div class="project-card-visual"><button class="project-photo-open" type="button" data-project-open aria-label="Agrandir la photo 7, structure Trina Solar avec onduleur 3 kW"><img class="project-card-main-image" src="assets/projects/raised-trina-3kw.jpg" alt="Installation photovolta&iuml;que Trina Solar sur structure inclin&eacute;e, photo annot&eacute;e avec un onduleur de 3 kW et une garantie de 30 ans." loading="lazy" decoding="async" /><span class="project-photo-expand" aria-hidden="true">&#8599;</span></button><span class="project-card-number">07 <i>/ 07</i></span></div>
+            <div class="project-photo-card-copy"><div class="project-photo-card-top"><small>TRINA SOLAR &middot; STRUCTURE</small><strong>Onduleur 3 kW</strong></div><h3>Installation inclin&eacute;e Trina</h3><p>La l&eacute;gende de la photo indique un onduleur de 3 kW et une garantie de 30 ans.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="projects-next-step" aria-labelledby="projects-next-title">
+        <div class="projects-next-step-inner"><p class="projects-eyebrow">VOTRE PROJET SOLAIRE</p><h2 id="projects-next-title">Pr&ecirc;t &agrave; passer<br /><em>&agrave; l&rsquo;&eacute;nergie solaire ?</em></h2><p>Parlez-nous de votre toiture et de vos besoins. Notre &eacute;quipe vous aidera &agrave; &eacute;tudier une installation adapt&eacute;e.</p><a class="button button-lime" href="contact.html?project=general#quote-form">Demander une &eacute;tude <span aria-hidden="true">&#8599;</span></a></div>
+        <span class="projects-next-step-mark" aria-hidden="true">&#10037;</span>
+      </section>
+    </main>
+
+    <dialog class="project-lightbox" aria-label="Photos des installations">
+      <div class="project-lightbox-inner">
+        <button class="project-lightbox-close" type="button" data-lightbox-close aria-label="Fermer les photos">×</button>
+        <div class="project-lightbox-head">
+          <div><p class="projects-eyebrow" data-lightbox-capacity></p><h2 data-lightbox-title></h2></div>
+          <p data-lightbox-description></p>
+        </div>
+        <figure class="project-lightbox-figure">
+          <img data-lightbox-image src="" alt="" />
+          <figcaption><span data-lightbox-image-count>01 / 07</span><span data-lightbox-image-alt-label>Photo de l&rsquo;installation</span></figcaption>
+        </figure>
+        <div class="project-lightbox-controls">
+          <div><button type="button" data-lightbox-prev aria-label="Photo précédente">←</button><button type="button" data-lightbox-next aria-label="Photo suivante">→</button></div>
+          <a data-lightbox-cta href="contact.html#quote-form">Parler de cette installation <span aria-hidden="true">&#8599;</span></a>
+        </div>
+      </div>
+    </dialog>
+
+    <footer class="site-footer cinematic-footer">
+      <div class="footer-wrap">
+        <div class="footer-grid">
+          <div class="footer-brand-column">
+            <a class="brand brand-footer" href="index.html#top" aria-label="SUN BUY Energy, accueil"><img class="brand-logo" src="assets/sun-buy-logo.svg" alt="SUN BUY Energy" width="768" height="520" /></a>
+            <p class="footer-description">Le soleil est là.<br />Faisons-en quelque chose de bien.</p>
+            <div class="footer-socials"><a href="https://www.facebook.com/SUN.BUY.ENERGY/" target="_blank" rel="noopener noreferrer"><span class="footer-social-mark" aria-hidden="true">f</span><span>Facebook</span><span class="footer-external" aria-hidden="true">↗</span></a><a href="https://wa.me/21628775400" target="_blank" rel="noopener noreferrer"><span class="footer-social-mark footer-whatsapp-mark" aria-hidden="true">↗</span><span>Écrire sur WhatsApp</span></a></div>
+          </div>
+          <nav class="footer-column" aria-label="Solutions"><h2 class="footer-column-title">Solutions</h2><a href="services.html">Énergie solaire</a><a href="products.html">Équipements</a><a href="projects.html">Projets</a></nav>
+          <nav class="footer-column" aria-label="À propos"><h2 class="footer-column-title">À propos</h2><a href="about.html">L’entreprise</a><a href="advice.html">Conseils</a><a href="contact.html">Contact</a></nav>
+          <div class="footer-column footer-contact-column"><h2 class="footer-column-title">Contact</h2><div class="footer-contact-items"><div class="footer-contact-item"><small>APPELEZ-NOUS</small><a href="tel:+21628775400" dir="ltr">+216 28 775 400</a></div><div class="footer-contact-item"><small>ÉCRIVEZ-NOUS</small><a href="mailto:sbe.energy01@gmail.com">sbe.energy01@gmail.com</a></div></div></div>
+        </div>
+        <div class="footer-bottom"><span>© SUN BUY Energy</span><a href="#top">Retour en haut ↑</a></div>
+      </div>
+    </footer>
+  </body>
+</html>
