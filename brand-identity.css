@@ -1,6 +1,6 @@
-/* Transparent SUN BUY Energy vector logo. */
+/* Compact circular SUN BUY Energy badge. */
 .handoff-page .site-header > .brand {
-  flex: 0 0 auto;
+  flex: 0 0 72px;
   padding: 0;
   border: 0;
   border-radius: 0;
@@ -10,11 +10,11 @@
 }
 .handoff-page .site-header > .brand .brand-logo {
   display: block;
-  width: 104px;
-  height: 70px;
+  width: 72px;
+  height: 72px;
   object-fit: contain;
 }
-.handoff-page .site-header.is-scrolled > .brand .brand-logo { width: 88px; height: 60px; }
+.handoff-page .site-header.is-scrolled > .brand .brand-logo { width: 64px; height: 64px; }
 .handoff-page .cinematic-footer .brand-footer {
   padding: 0;
   border: 0;
@@ -23,7 +23,7 @@
   box-shadow: none;
 }
 .handoff-page .cinematic-footer .brand-footer .brand-logo {
-  width: 112px;
+  width: 76px;
   height: 76px;
   object-fit: contain;
 }
@@ -32,9 +32,10 @@
   to { opacity: 1; transform: translateY(0) scale(1); }
 }
 @media (max-width: 720px) {
-  .handoff-page .site-header > .brand .brand-logo { width: 84px; height: 56px; }
-  .handoff-page .site-header.is-scrolled > .brand .brand-logo { width: 76px; height: 52px; }
-  .handoff-page .cinematic-footer .brand-footer .brand-logo { width: 88px; height: 60px; }
+  .handoff-page .site-header > .brand { flex-basis: 60px; }
+  .handoff-page .site-header > .brand .brand-logo { width: 60px; height: 60px; }
+  .handoff-page .site-header.is-scrolled > .brand .brand-logo { width: 54px; height: 54px; }
+  .handoff-page .cinematic-footer .brand-footer .brand-logo { width: 64px; height: 64px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .handoff-page .site-header > .brand { animation: none; }

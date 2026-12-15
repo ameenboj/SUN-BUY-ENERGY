@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://sunbuy.tn/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-TN" href="https://sunbuy.tn/" />
+    <xhtml:link rel="alternate" hreflang="ar-TN" href="https://sunbuy.tn/?sbe_lang=ar" />
+  </url>
+  <url>
+    <loc>https://sunbuy.tn/?sbe_lang=ar</loc>
+    <xhtml:link rel="alternate" hreflang="fr-TN" href="https://sunbuy.tn/" />
+    <xhtml:link rel="alternate" hreflang="ar-TN" href="https://sunbuy.tn/?sbe_lang=ar" />
+  </url>
+  <url>
+    <loc>https://sunbuy.tn/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr-TN" href="https://sunbuy.tn/about.html" />
+    <xhtml:link rel="alternate" hreflang="ar-TN" href="https://sunbuy.tn/about.html?sbe_lang=ar" />
+  </url>
+  <url>
+    <loc>https://sunbuy.tn/about.html?sbe_lang=ar</loc>
+    <xhtml:link rel="alternate" hreflang="fr-TN" href="https://sunbuy.tn/about.html" />
+    <xhtml:link rel="alternate" hreflang="ar-TN" href="https://sunbuy.tn/about.html?sbe_lang=ar" />
+  </url>
+  <url>
+    <loc>https://sunbuy.tn/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr-TN" href="https://sunbuy.tn/services.html" />
+    <xhtml:link rel="alternate" hreflang="ar-TN" href="https://sunbuy.tn/services.html?sbe_lang=ar" />
+  </url>
+  <url>
+    <loc>https://sunbuy.tn/services.html?sbe_lang=ar</loc>
+    <xhtml:link rel="alternate" hreflang="fr-TN" href="https://sunbuy.tn/services.html" />
+    <xhtml:link rel="alternate" hreflang="ar-TN" href="https://sunbuy.tn/services.html?sbe_lang=ar" />
+  </url>
+  <url>
+    <loc>https://sunbuy.tn/products.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr-TN" href="https://sunbuy.tn/products.html" />
+    <xhtml:link rel="alternate" hreflang="ar-TN" href="https://sunbuy.tn/products.html?sbe_lang=ar" />
+  </url>
+  <url>
+    <loc>https://sunbuy.tn/products.html?sbe_lang=ar</loc>
+    <xhtml:link rel="alternate" hreflang="fr-TN" href="https://sunbuy.tn/products.html" />
+    <xhtml:link rel="alternate" hreflang="ar-TN" href="https://sunbuy.tn/products.html?sbe_lang=ar" />
+  </url>
+  <url>
+    <loc>https://sunbuy.tn/projects.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr-TN" href="https://sunbuy.tn/projects.html" />
+    <xhtml:link rel="alternate" hreflang="ar-TN" href="https://sunbuy.tn/projects.html?sbe_lang=ar" />
+  </url>
+  <url>
+    <loc>https://sunbuy.tn/projects.html?sbe_lang=ar</loc>
+    <xhtml:link rel="alternate" hreflang="fr-TN" href="https://sunbuy.tn/projects.html" />
+    <xhtml:link rel="alternate" hreflang="ar-TN" href="https://sunbuy.tn/projects.html?sbe_lang=ar" />
+  </url>
+  <url>
+    <loc>https://sunbuy.tn/advice.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr-TN" href="https://sunbuy.tn/advice.html" />
+    <xhtml:link rel="alternate" hreflang="ar-TN" href="https://sunbuy.tn/advice.html?sbe_lang=ar" />
+  </url>
+  <url>
+    <loc>https://sunbuy.tn/advice.html?sbe_lang=ar</loc>
+    <xhtml:link rel="alternate" hreflang="fr-TN" href="https://sunbuy.tn/advice.html" />
+    <xhtml:link rel="alternate" hreflang="ar-TN" href="https://sunbuy.tn/advice.html?sbe_lang=ar" />
+  </url>
+  <url>
+    <loc>https://sunbuy.tn/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr-TN" href="https://sunbuy.tn/contact.html" />
+    <xhtml:link rel="alternate" hreflang="ar-TN" href="https://sunbuy.tn/contact.html?sbe_lang=ar" />
+  </url>
+  <url>
+    <loc>https://sunbuy.tn/contact.html?sbe_lang=ar</loc>
+    <xhtml:link rel="alternate" hreflang="fr-TN" href="https://sunbuy.tn/contact.html" />
+    <xhtml:link rel="alternate" hreflang="ar-TN" href="https://sunbuy.tn/contact.html?sbe_lang=ar" />
+  </url>
+</urlset>

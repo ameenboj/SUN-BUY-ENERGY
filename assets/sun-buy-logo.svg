@@ -1,62 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 520" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
   <title id="title">SUN BUY Energy</title>
-  <desc id="desc">Blue SBE lettering above the words Sun Buy Energy, with golden sun rays.</desc>
-  <defs>
-    <linearGradient id="blue-face" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#0755d4" />
-      <stop offset=".48" stop-color="#063da7" />
-      <stop offset="1" stop-color="#082766" />
-    </linearGradient>
-    <linearGradient id="gold-rays" x1="0" y1="0" x2="1" y2=".15">
-      <stop offset="0" stop-color="#ffc516" />
-      <stop offset=".5" stop-color="#ffdf14" />
-      <stop offset="1" stop-color="#ff9f08" />
-    </linearGradient>
-  </defs>
-  <style>
-    @keyframes ray-rise {
-      from { opacity: 0; transform: translateY(14px) scaleY(.72); }
-      to { opacity: 1; transform: translateY(0) scaleY(1); }
-    }
-    @keyframes letters-arrive {
-      from { opacity: 0; transform: translateY(12px) scale(.985); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-    @keyframes rays-glow {
-      0%, 100% { opacity: .94; }
-      50% { opacity: 1; }
-    }
-    .rays { animation: rays-glow 6s 1.25s ease-in-out infinite; }
-    .rays path { transform-box: fill-box; transform-origin: center bottom; opacity: 0; animation: ray-rise .72s cubic-bezier(.2,.75,.25,1) both; }
-    .rays path:nth-child(1) { animation-delay: .02s; }
-    .rays path:nth-child(2), .rays path:nth-child(3) { animation-delay: .09s; }
-    .rays path:nth-child(4), .rays path:nth-child(5) { animation-delay: .16s; }
-    .rays path:nth-child(6), .rays path:nth-child(7) { animation-delay: .23s; }
-    .rays path:nth-child(8), .rays path:nth-child(9) { animation-delay: .30s; }
-    .rays path:nth-child(10), .rays path:nth-child(11) { animation-delay: .37s; }
-    .rays path:nth-child(12), .rays path:nth-child(13) { animation-delay: .44s; }
-    .main-letters, .signature { transform-box: fill-box; transform-origin: center; }
-    .main-letters { animation: letters-arrive .75s .38s cubic-bezier(.2,.75,.25,1) both; }
-    .signature { animation: letters-arrive .7s .62s cubic-bezier(.2,.75,.25,1) both; }
-    @media (prefers-reduced-motion: reduce) {
-      .rays, .rays path, .main-letters, .signature { animation: none !important; opacity: 1; transform: none; }
-    }
-  </style>
-  <g class="rays" fill="url(#gold-rays)" aria-hidden="true">
-    <path d="M356 285 366 8 388 285Z" />
-    <path d="M327 286 248 42 365 286Z" />
-    <path d="M402 286 520 42 385 286Z" />
-    <path d="M298 290 166 88 345 290Z" />
-    <path d="M430 290 602 88 399 290Z" />
-    <path d="M260 295 88 164 326 295Z" />
-    <path d="M465 295 683 164 414 295Z" />
-    <path d="M222 303 28 236 308 303Z" />
-    <path d="M500 303 740 236 428 303Z" />
-    <path d="M282 287 218 146 330 287Z" fill="#ffba0b" />
-    <path d="M450 287 554 146 402 287Z" fill="#ffba0b" />
-    <path d="M190 304 110 260 292 304Z" fill="#ffcf08" />
-    <path d="M530 304 666 260 430 304Z" fill="#ffcf08" />
+  <desc id="desc">A compact round white badge with golden sun rays and navy SBE lettering.</desc>
+  <circle cx="48" cy="48" r="44" fill="#FFFFFF" stroke="#E8AC22" stroke-width="2.5" />
+  <g fill="none" stroke="#E8AC22" stroke-linecap="round" stroke-width="3.2" aria-hidden="true">
+    <path d="M48 11v21M35 15l6 18M61 15l-6 18M23 23l13 16M73 23 60 39M16 37l16 7M80 37l-16 7" />
   </g>
-  <text class="main-letters" x="384" y="393" text-anchor="middle" fill="url(#blue-face)" stroke="#f4f6ff" stroke-width="2.4" paint-order="stroke fill" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="239" font-weight="900" letter-spacing="-8">SBE</text>
-  <text class="signature" x="384" y="486" text-anchor="middle" fill="url(#blue-face)" stroke="#f4f6ff" stroke-width="1.5" paint-order="stroke fill" font-family="Georgia, 'Times New Roman', serif" font-size="65" font-style="italic" font-weight="700" letter-spacing="-1.5">Sun Buy Energy</text>
+  <text x="48" y="73" text-anchor="middle" fill="#14285E" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="26" font-weight="900" letter-spacing="-1.2">SBE</text>
 </svg>

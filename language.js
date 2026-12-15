@@ -97,19 +97,34 @@
     });
   };
 
+  const updateLocalizedMetadata = () => {
+    const canonical = document.querySelector('link[rel="canonical"]');
+    if (!canonical) return;
+    const localizedUrl = new URL(canonical.href);
+    localizedUrl.searchParams.delete('sbe_lang');
+    if (language === 'ar') localizedUrl.searchParams.set('sbe_lang', 'ar');
+    canonical.href = localizedUrl.href;
+
+    const socialUrl = document.querySelector('meta[property="og:url"]');
+    if (socialUrl) socialUrl.content = localizedUrl.href;
+    const socialLocale = document.querySelector('meta[property="og:locale"]');
+    if (socialLocale) socialLocale.content = language === 'ar' ? 'ar_TN' : 'fr_TN';
+  };
+
   const setLanguage = (nextLanguage, persist = true) => {
     language = nextLanguage === 'ar' ? 'ar' : 'fr';
     document.documentElement.lang = language;
     document.documentElement.dir = language === 'ar' ? 'rtl' : 'ltr';
     applyTree(document.documentElement);
     updateLanguageButton();
+    updateLocalizedMetadata();
     if (persist) {
       try { localStorage.setItem('sun-buy-language', language); } catch (_error) { /* Local files may block storage. */ }
-      const currentUrl = new URL(window.location.href);
-      if (language === 'ar') currentUrl.searchParams.set('sbe_lang', 'ar');
-      else currentUrl.searchParams.delete('sbe_lang');
-      try { window.history.replaceState(null, '', currentUrl); } catch (_error) { /* File URLs may not support history updates. */ }
     }
+    const currentUrl = new URL(window.location.href);
+    if (language === 'ar') currentUrl.searchParams.set('sbe_lang', 'ar');
+    else currentUrl.searchParams.delete('sbe_lang');
+    try { window.history.replaceState(null, '', currentUrl); } catch (_error) { /* File URLs may not support history updates. */ }
   };
 
   document.querySelectorAll('[data-language-toggle]').forEach((button) => {
